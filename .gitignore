@@ -16,10 +16,17 @@ ENV/
 __pycache__/
 *.pyc
 
-# Environment variables & local IDE settings
+# Environment variables, keys & local settings
 .env
 .env.local
+*.pem
+*.key
 .DS_Store
 Thumbs.db
 .vscode/
 .idea/
+
+# Internal guides, PDFs, and agent skill workflows
+.agent/
+*.pdf
+Matra_AI_Build_Guide.md
